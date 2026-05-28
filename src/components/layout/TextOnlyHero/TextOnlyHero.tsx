@@ -1,10 +1,8 @@
-import React from "react";
-import "./TextOnlyHero.scss";
-import { BtnThemes, TwoButtonsArray } from "@/types/buttons";
-import Eyebrow from "@/components/Eyebrow/Eyebrow";
 import { TwoButtons } from "@/components/Buttons/Buttons";
+import Eyebrow from "@/components/Eyebrow/Eyebrow";
 import { useFadeInChildren } from "@/hooks/useFadeIn";
-import './TextOnlyHero.scss';
+import { BtnThemes, TwoButtonsArray } from "@/types/buttons";
+import "./TextOnlyHero.scss";
 
 type TextOnlyStyleProps = {
     variation?: "left" | "center";

@@ -5,7 +5,6 @@ import { useFadeIn } from "@/hooks/useFadeIn";
 import CopyOnly from "@/components/CopyOnly/CopyOnly";
 import TextOnlyHero from "@/components/layout/TextOnlyHero/TextOnlyHero";
 import content from './content';
-import './PrivacyPolicy.scss'
 
 export default function PrivacyPolicy({}) {
     const googleAnaRef = useFadeIn<HTMLDivElement>();
