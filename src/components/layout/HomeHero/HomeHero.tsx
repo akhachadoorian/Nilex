@@ -6,7 +6,6 @@ import { TwoButtons } from "@/components/Buttons/Buttons";
 import Eyebrow from "@/components/Eyebrow/Eyebrow";
 import { TwoButtonsArray } from "@/types/buttons";
 
-
 type HomeHeroProps = {
     eyebrow?: string;
     header: string;

@@ -1,9 +1,10 @@
 import React from "react";
 import "./TextOnlyHero.scss";
-import { BtnThemes, TwoButtonsArray } from "../../types/buttons";
-import Eyebrow from "../../components/Eyebrow/Eyebrow";
-import { TwoButtons } from "../../components/Buttons/Buttons";
-import { useFadeInChildren } from "../../hooks/useFadeIn";
+import { BtnThemes, TwoButtonsArray } from "@/types/buttons";
+import Eyebrow from "@/components/Eyebrow/Eyebrow";
+import { TwoButtons } from "@/components/Buttons/Buttons";
+import { useFadeInChildren } from "@/hooks/useFadeIn";
+import './TextOnlyHero.scss';
 
 type TextOnlyStyleProps = {
     variation?: "left" | "center";
@@ -74,7 +75,7 @@ export default function TextOnlyHero({
                 </div>
             )}
 
-            <div className="home_hero-content-wrapper">
+            <div className="text_only_hero-content-wrapper">
                 <div className="text_only_hero-content">
                     {eyebrow && (
                         <Eyebrow

@@ -6,8 +6,7 @@ import ProductCards from "@/components/ProductCards/ProductCards";
 import ValuesGrid from "@/components/ValuesGrid/ValuesGrid";
 import { useFadeIn } from "@/hooks/useFadeIn";
 import content from './content';
-
-export { homeSEO as metadata } from "@/data/seoContent";
+import './Home.scss';
 
 export default function Home({}) {
     const aboutRef = useFadeIn<HTMLDivElement>();

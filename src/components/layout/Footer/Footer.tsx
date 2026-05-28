@@ -3,7 +3,7 @@ import { EnvelopeIcon, LinkIcon, PhoneIcon } from "@phosphor-icons/react";
 
 import "./Footer.scss";
 import { useFadeInChildren } from "@/hooks/useFadeIn";
-import { CONTACT_ITEMS } from "@/data/CONTACT_ITEMS";
+import { CONTACT_ITEMS } from "@/data/contactItems";
 import { LenisLink } from "@/utils/LenisLink";
 
 function Footer({}) {

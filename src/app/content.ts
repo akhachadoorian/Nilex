@@ -1,5 +1,5 @@
 import { ProductCardProps } from "@/components/ProductCards/ProductCards";
-import { CONTACT_ITEMS } from "@/data/CONTACT_ITEMS";
+import { CONTACT_ITEMS } from "@/data/contactItems";
 import { ThreeButtonsArray, TwoButtonsArray } from "@/types/buttons";
 import { NonEmptyArray } from "@/types/utility";
 

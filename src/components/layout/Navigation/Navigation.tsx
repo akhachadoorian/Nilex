@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import "./Navigation.scss";
 import { LenisLink } from "@/utils/LenisLink";
 import { NAV_ITEMS } from "@/data/navItems";
-import { CONTACT_ITEMS } from "@/data/CONTACT_ITEMS";
+import { CONTACT_ITEMS } from "@/data/contactItems";
 import Buttons from "@/components/Buttons/Buttons";
 import { useFadeIn } from "@/hooks/useFadeIn";
 
