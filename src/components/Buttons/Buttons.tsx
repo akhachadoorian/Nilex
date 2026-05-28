@@ -1,3 +1,5 @@
+'use client';
+
 import React from "react";
 import "./Buttons.scss";
 import {
@@ -7,9 +9,9 @@ import {
     ThreeButtonsProps,
     TwoButtonsProps,
 } from "../../types/buttons";
-import { Link } from "react-router-dom";
 import { ArrowRightIcon } from "@phosphor-icons/react";
 import { ColorVariables } from "../../types/colors";
+import { LenisLink } from "@/utils/LenisLink";
 
 export default function Buttons({
     className,
@@ -32,9 +34,9 @@ export default function Buttons({
         "--stone-000") as ColorVariables;
 
     return (
-        <Link
+        <LenisLink
             className={`btn ${btnClass}`}
-            to={btnSettings.link}
+            href={btnSettings.link}
             target={btnSettings.target ?? "_self"}
         >
             <p className="btn-text">{btnSettings.btnText}</p>
@@ -45,7 +47,7 @@ export default function Buttons({
                     size={"var(--text-s)"}
                 />
             )}
-        </Link>
+        </LenisLink>
     );
 }
 

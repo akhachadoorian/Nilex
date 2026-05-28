@@ -1,5 +1,10 @@
-import { SEOProps } from "../utils/SEO";
 
+type SEOProps = {
+    title: string;
+    description: string;
+    canonical: string;
+    noIndex?: boolean;
+};
 export const homeSEO = {
     title: "Nilex Industrial | Safety & Industrial Supplies — Mobile, AL",
     description: "Nilex Industrial is a woman-owned, family-run safety and industrial supply company based in Mobile, AL. PPE, gloves, lighting, and more.",

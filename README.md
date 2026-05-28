@@ -1,45 +1,36 @@
-# Nilex Industrial & Safety Supplies
-
-Marketing website for [Nilex Industrial and Safety Supplies](https://nilexindustrial.com) — a woman-owned, family-run small business providing industrial and safety products since 2012.
-
-## Tech Stack
-
-- **React 19** + **TypeScript**
-- **Vite** — build tool and dev server
-- **GSAP** + **Lenis** — scroll-triggered animations and smooth scrolling
-- **React Router** — client-side routing
-- **Sass** — styling
-- **FontAwesome** + **Phosphor Icons** — iconography
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
 
+First, run the development server:
+
 ```bash
-npm install
 npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Scripts
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-| Command | Description |
-|---|---|
-| `npm run dev` | Start the local dev server |
-| `npm run build` | Type-check and build for production |
-| `npm run preview` | Preview the production build locally |
-| `npm run deploy` | Build and deploy to GitHub Pages |
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Project Structure
+## Learn More
 
-```
-src/
-├── components/     # Reusable UI components
-├── data/           # Page content and copy
-├── hooks/          # Custom React hooks
-├── pages/          # Page-level components
-└── types/          # Shared TypeScript types
-```
+To learn more about Next.js, take a look at the following resources:
 
-## Deployment
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-The site deploys to GitHub Pages via `gh-pages`. Run `npm run deploy` to build and publish to the `gh-pages` branch.
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
