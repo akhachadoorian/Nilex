@@ -1,4 +1,4 @@
-import { contactItems } from "../../data/contactItems";
+import { contactEmail, contactPhone } from "../../data/contactItems";
 import { ThreeButtonsArray } from "../../types/buttons";
 
 const hero = {
@@ -32,13 +32,13 @@ const googleAnalytics ={
     body: "Reach out directly at mark@nilexindustrial.com or (251) 458-9718.",
     buttons: [
         {
-            btnText: contactItems[0].cta,
-            link: contactItems[0].link,
+            btnText: contactPhone.cta,
+            link: contactPhone.link,
             target: "_blank",
         },
         {
-            btnText: contactItems[1].cta,
-            link: contactItems[1].link,
+            btnText: contactEmail.cta,
+            link: contactEmail.link,
             target: "_blank",
         },
     ] satisfies ThreeButtonsArray,

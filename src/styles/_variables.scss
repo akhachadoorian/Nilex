@@ -1,8 +1,8 @@
-@forward 'mixins';
-@forward 'tokens/breakpoints';
-@forward 'tokens/spacing';
-@forward 'tokens/layout';
-@forward 'tokens/typography';
+@forward 'styles/mixins';
+@forward 'styles/tokens/breakpoints';
+@forward 'styles/tokens/spacing';
+@forward 'styles/tokens/layout';
+@forward 'styles/tokens/typography';
 
 // ── SCSS variables ────────────────────────────────────────────
 $max-width: 1600px;

@@ -1,12 +1,12 @@
-import React, { useEffect, useState } from "react";
-import { NAV_ITEMS } from "../../data/navItems";
-import { Link } from "react-router-dom";
+'use client'
+import { useEffect, useState } from "react";
+
 import "./Navigation.scss";
-import { useFadeIn } from "../../hooks/useFadeIn";
-import { LenisLink } from "../../utils/LenisLink";
-import Buttons from "../Buttons/Buttons";
-import { contactItems } from "../../data/contactItems";
-// import Logo from '/assets/OrangeLogo.svg';
+import { LenisLink } from "@/utils/LenisLink";
+import { NAV_ITEMS } from "@/data/navItems";
+import { CONTACT_ITEMS } from "@/data/CONTACT_ITEMS";
+import Buttons from "@/components/Buttons/Buttons";
+import { useFadeIn } from "@/hooks/useFadeIn";
 
 function Navigation({}) {
     const ref = useFadeIn<HTMLDivElement>();
@@ -29,7 +29,7 @@ function Navigation({}) {
     return (
         <header ref={ref} className="navigation">
             <div className="navigation-inner">
-                <LenisLink to="/" className="navigation-logo">
+                <LenisLink href="/" className="navigation-logo">
                     <img src={"/assets/NilexOnlyWhite.svg"} alt="Nilex Logo" />
                 </LenisLink>
 
@@ -37,7 +37,7 @@ function Navigation({}) {
                     {NAV_ITEMS.map((item, idx) => (
                         <LenisLink
                             key={idx}
-                            to={item.link}
+                            href={item.link}
                             className={`nav-link ${item.style === "button" ? "nav-button" : ""}`}
                         >
                             <p className="nav-text">{item.text}</p>
@@ -60,7 +60,7 @@ function Navigation({}) {
                         {NAV_ITEMS.map((item, idx) => (
                             <LenisLink
                                 key={idx}
-                                to={item.link}
+                                href={item.link}
                                 className={`mobile_nav-link ${item.style === "button" ? "mobile_nav-button" : ""}`}
                                 onClick={closeMenu}
                             >
@@ -70,7 +70,7 @@ function Navigation({}) {
                     </div>
 
                     <div className="contact_btns">
-                        {contactItems.map((c, idx) => (
+                        {CONTACT_ITEMS.map((c, idx) => (
                             <Buttons
                                 key={idx}
                                 btnSettings={{

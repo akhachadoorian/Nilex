@@ -1,9 +1,11 @@
+'use client'
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import "./HomeHero.scss";
-import Eyebrow from "../../components/Eyebrow/Eyebrow";
-import { TwoButtons } from "../../components/Buttons/Buttons";
-import { TwoButtonsArray } from "../../types/buttons";
+import { TwoButtons } from "@/components/Buttons/Buttons";
+import Eyebrow from "@/components/Eyebrow/Eyebrow";
+import { TwoButtonsArray } from "@/types/buttons";
+
 
 type HomeHeroProps = {
     eyebrow?: string;
@@ -32,9 +34,12 @@ export default function HomeHero({
 
     // Handles the number of hexagons
     const mobileScreenSize = 750;
-    const [screenWidth, setWidth] = useState(
-        window.innerWidth < mobileScreenSize,
-    );
+    const [screenWidth, setWidth] = useState(false);
+
+    useEffect(() => {
+    setWidth(window.innerWidth < mobileScreenSize);
+}, []);
+
 
     useEffect(() => {
         const svg = svgRef.current;

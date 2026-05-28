@@ -1,11 +1,10 @@
-import React from "react";
-
-import { contactItems } from "../../data/contactItems";
-import "./Footer.scss";
-import { Link } from "react-router-dom";
+'use client'
 import { EnvelopeIcon, LinkIcon, PhoneIcon } from "@phosphor-icons/react";
-import { useFadeInChildren } from "../../hooks/useFadeIn";
-import { LenisLink } from "../../utils/LenisLink";
+
+import "./Footer.scss";
+import { useFadeInChildren } from "@/hooks/useFadeIn";
+import { CONTACT_ITEMS } from "@/data/CONTACT_ITEMS";
+import { LenisLink } from "@/utils/LenisLink";
 
 function Footer({}) {
     const copyrightYear = new Date().getFullYear();
@@ -31,7 +30,7 @@ function Footer({}) {
                             Get in Touch
                         </p>
                         <div className="footer_right-contact_links mwc-animate">
-                            {contactItems.map((c, idx) => {
+                            {CONTACT_ITEMS.map((c, idx) => {
                                 let IconComponent =
                                     c.kind === "phone"
                                         ? PhoneIcon
@@ -49,7 +48,7 @@ function Footer({}) {
                                 return (
                                     <LenisLink
                                         key={idx}
-                                        to={c.link}
+                                        href={c.link}
                                         className="contact_link"
                                     >
                                         <div className="hex_icon">
@@ -72,7 +71,7 @@ function Footer({}) {
                         </p>
 
                         <LenisLink
-                            to={"/privacy-policy"}
+                            href={"/privacy-policy"}
                             target="_self"
                             className="footer_right-lower-link"
                         >
@@ -80,7 +79,7 @@ function Footer({}) {
                         </LenisLink>
 
                         <LenisLink
-                            to={"https://akhachadoorian.github.io/Resume/"}
+                            href={"https://akhachadoorian.github.io/Resume/"}
                             target="_blank"
                             className="footer_right-lower-link"
                         >

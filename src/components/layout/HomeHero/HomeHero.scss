@@ -1,5 +1,6 @@
-@use "../../styles/variables" as *;
-@use "../../styles/tokens/typography" as typo;
+@use "@/styles/variables" as *;
+
+@use "@/styles/tokens/typography" as typo;
 
 .hex-canvas {
     position: absolute;

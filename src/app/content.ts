@@ -1,7 +1,7 @@
-import { ProductCardProps } from "../../components/ProductCards/ProductCards";
-import { ThreeButtonsArray, TwoButtonsArray } from "../../types/buttons";
-import { NonEmptyArray } from "../../types/utility";
-import { contactItems } from "../../data/contactItems";
+import { ProductCardProps } from "@/components/ProductCards/ProductCards";
+import { CONTACT_ITEMS } from "@/data/CONTACT_ITEMS";
+import { ThreeButtonsArray, TwoButtonsArray } from "@/types/buttons";
+import { NonEmptyArray } from "@/types/utility";
 
 const hero = {
     eyebrow: "Small Business, Big Safety",
@@ -78,13 +78,13 @@ const contact = {
         body: "We're here to help with all your industrial and safety supply needs! Whether you have questions about our products, need a custom solution, or want to place an order, our team is ready to assist you.",
         buttons: [
             {
-                btnText: contactItems[0].cta,
-                link: contactItems[0].link,
+                btnText: CONTACT_ITEMS[0].cta,
+                link: CONTACT_ITEMS[0].link,
                 target: "_blank",
             },
             {
-                btnText: contactItems[1].cta,
-                link: contactItems[1].link,
+                btnText: CONTACT_ITEMS[1].cta,
+                link: CONTACT_ITEMS[1].link,
                 target: "_blank",
             },
         ] satisfies ThreeButtonsArray,
@@ -97,12 +97,12 @@ const contact = {
 //     {
 //         title: "Give Us a Call",
 //         body: "Prefer to speak directly? Call us at (251) 458-9718. We're happy to talk through your needs and find the right solution.",
-//         link: contactItems[0],
+//         link: CONTACT_ITEMS[0],
 //     },
 //     {
 //         title: "Send an Email",
 //         body: "For inquiries, quotes, or expert advice on our industrial and safety supplies, feel free to email us at mark@nilexindustrial.com.",
-//         link: contactItems[1],
+//         link: CONTACT_ITEMS[1],
 //     },
 // ];
 
