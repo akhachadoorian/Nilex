@@ -8,7 +8,7 @@ import "@/styles/main.scss";
 export const metadata: Metadata = {
     title: "Nilex Industrial | Safety & Industrial Supplies — Mobile, AL",
     description:
-        "Nilex Industrial is a woman-owned, family-run safety and industrial supply company based in Mobile, AL. PPE, gloves, lighting, and more. Call (251) 458-9718.",
+        "Nilex Industrial is a woman-owned, family-run safety and industrial supply company based in Mobile, AL. PPE, gloves, lighting, and more.",
     robots: "index, follow",
     verification: {
         google: "YPMVenJkUa6BlbvxZn_rEaa1t4DCh2Ss5-9B3ZIO-Vw",
