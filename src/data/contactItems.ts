@@ -2,8 +2,8 @@ import type { ContactEmail, ContactItem, ContactPhone } from "../types/contact";
 
 const email: ContactEmail = {
     kind: "email",
-    email: "mark@nilexindustrical.com",
-    link: "mailto:mark@nilexindustrical.com",
+    email: "mark@nilexindustrial.com",
+    link: "mailto:mark@nilexindustrial.com",
     cta: "Send an Email",
 };
 
