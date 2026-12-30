@@ -1,5 +1,5 @@
 import { ProductCardProps } from "@/components/ProductCards/ProductCards";
-import { contactPhone } from "@/data/contactItems";
+import { contactEmail } from "@/data/contactItems";
 import { ThreeButtonsArray, TwoButtonsArray } from "@/types/buttons";
 import { NonEmptyArray } from "@/types/utility";
 
@@ -77,14 +77,9 @@ const contact = {
         header: "Need Industrial Gear? Let's Talk.",
         body: "We're here to help with all your industrial and safety supply needs! Whether you have questions about our products, need a custom solution, or want to place an order, our team is ready to assist you.",
         buttons: [
-            // {
-            //     btnText: CONTACT_ITEMS[0].cta,
-            //     link: CONTACT_ITEMS[0].link,
-            //     target: "_blank",
-            // },
             {
-                btnText: contactPhone.cta,
-                link: contactPhone.link,
+                btnText: contactEmail.cta,
+                link: contactEmail.link,
                 target: "_blank",
             },
         ] satisfies ThreeButtonsArray,
