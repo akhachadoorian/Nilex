@@ -28,11 +28,6 @@ const questions = {
     header: "Questions About Our Policy?",
     body: `<p>Reach out directly at <a href='${contactEmail.link}'>${contactEmail.email}</a>.</p>`,
     buttons: [
-        // {
-        //     btnText: contactPhone.cta,
-        //     link: contactPhone.link,
-        //     target: "_blank",
-        // },
         {
             btnText: contactEmail.cta,
             link: contactEmail.link,

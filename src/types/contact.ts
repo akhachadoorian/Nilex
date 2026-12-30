@@ -22,7 +22,7 @@ export type ContactPhone = {
   kind: 'phone',
   /** Internal/back-end label for this entry */
   name?: string,
-  /** The raw phone number, e.g. `2514589718` */
+  /** The raw phone number, e.g. `5555550100` */
   phone: string,
   /**
    * `tel:` URI derived from `phone` with formatting stripped.
