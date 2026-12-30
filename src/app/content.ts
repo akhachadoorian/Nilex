@@ -1,5 +1,5 @@
 import { ProductCardProps } from "@/components/ProductCards/ProductCards";
-import { CONTACT_ITEMS } from "@/data/contactItems";
+import { contactPhone } from "@/data/contactItems";
 import { ThreeButtonsArray, TwoButtonsArray } from "@/types/buttons";
 import { NonEmptyArray } from "@/types/utility";
 
@@ -77,40 +77,25 @@ const contact = {
         header: "Need Industrial Gear? Let's Talk.",
         body: "We're here to help with all your industrial and safety supply needs! Whether you have questions about our products, need a custom solution, or want to place an order, our team is ready to assist you.",
         buttons: [
+            // {
+            //     btnText: CONTACT_ITEMS[0].cta,
+            //     link: CONTACT_ITEMS[0].link,
+            //     target: "_blank",
+            // },
             {
-                btnText: CONTACT_ITEMS[0].cta,
-                link: CONTACT_ITEMS[0].link,
-                target: "_blank",
-            },
-            {
-                btnText: CONTACT_ITEMS[1].cta,
-                link: CONTACT_ITEMS[1].link,
+                btnText: contactPhone.cta,
+                link: contactPhone.link,
                 target: "_blank",
             },
         ] satisfies ThreeButtonsArray,
     },
 };
 
-
-
-//  const contactCardsContent = [
-//     {
-//         title: "Give Us a Call",
-//         body: "Prefer to speak directly? Call us at (251) 458-9718. We're happy to talk through your needs and find the right solution.",
-//         link: CONTACT_ITEMS[0],
-//     },
-//     {
-//         title: "Send an Email",
-//         body: "For inquiries, quotes, or expert advice on our industrial and safety supplies, feel free to email us at mark@nilexindustrial.com.",
-//         link: CONTACT_ITEMS[1],
-//     },
-// ];
-
 const homeContent = {
     hero: hero,
     about: about,
     products: products,
-    contact: contact
+    contact: contact,
 };
 
 export default homeContent;

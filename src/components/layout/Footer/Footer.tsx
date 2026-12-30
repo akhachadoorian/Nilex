@@ -1,4 +1,4 @@
-'use client'
+"use client";
 import { EnvelopeIcon, LinkIcon, PhoneIcon } from "@phosphor-icons/react";
 
 import "./Footer.scss";
@@ -31,14 +31,14 @@ function Footer({}) {
                         </p>
                         <div className="footer_right-contact_links mwc-animate">
                             {CONTACT_ITEMS.map((c, idx) => {
-                                let IconComponent =
+                                const IconComponent =
                                     c.kind === "phone"
                                         ? PhoneIcon
                                         : c.kind === "email"
                                           ? EnvelopeIcon
                                           : LinkIcon;
 
-                                let text =
+                                const text =
                                     c.kind === "phone"
                                         ? c.phone
                                         : c.kind === "email"
